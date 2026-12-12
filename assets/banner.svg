@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Scallos">
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B27A"/>
+      <stop offset="0.55" stop-color="#C07A3E"/>
+      <stop offset="1" stop-color="#8E5226"/>
+    </linearGradient>
+    <pattern id="meander" width="40" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 2 H40 M0 30 H40 M30 30 V9 H7 V23 H22 V16 H14" fill="none" stroke="#B8763F" stroke-width="3" stroke-linecap="square"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="8" width="1280" height="32" fill="url(#meander)" opacity="0.55"/>
+  <rect x="0" y="260" width="1280" height="32" fill="url(#meander)" opacity="0.55"/>
+  <text x="640" y="160" text-anchor="middle" font-family="Didot, 'Bodoni 72', Georgia, 'Times New Roman', serif" font-size="96" letter-spacing="22" fill="url(#bronze)">SCALLOS</text>
+  <text x="640" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="14" fill="#B8763F">ΣΚΑΛΛΟΣ</text>
+  <text x="640" y="236" text-anchor="middle" font-family="'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="21" fill="#8B949E">앱과 게임을 만드는 개발자</text>
+</svg>
