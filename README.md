@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Scallos · 앱과 게임을 만드는 개발자" width="100%">
-</p>
-
 안녕하세요, <b>스칼로스(Scallos)</b>입니다.<br>
 생활하면서 아쉬웠던 것들을 작은 앱과 게임으로 만들고 있어요.
 
