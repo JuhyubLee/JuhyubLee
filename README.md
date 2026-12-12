@@ -16,14 +16,14 @@
       <a href="https://apps.apple.com/kr/app/id6834828359"><img src="assets/kkosunnae.png" width="88" alt="꼬순내잡화점 아이콘"></a><br>
       <b>꼬순내잡화점</b><br>
       <sub>동물 친구와 함께 키우는<br>작은 분식집 게임</sub><br>
-      <sub><code>JavaScript</code> <code>Capacitor</code></sub><br>
+      <sub><code>JavaScript</code>&nbsp;<code>Capacitor</code></sub><br>
       <a href="https://apps.apple.com/kr/app/id6834828359">App Store</a> · <a href="https://github.com/JuhyubLee/schnauzer-cafe">코드</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/kr/app/id6764276354"><img src="assets/couple-diary.png" width="88" alt="우리의 기록 아이콘"></a><br>
       <b>우리의 기록</b><br>
       <sub>연인과 함께 하루와 추억을<br>쌓는 커플 다이어리</sub><br>
-      <sub><code>Flutter</code> <code>Supabase</code></sub><br>
+      <sub><code>Flutter</code>&nbsp;<code>Supabase</code></sub><br>
       <a href="https://apps.apple.com/kr/app/id6764276354">App Store</a>
     </td>
     <td align="center" valign="top" width="33%">
