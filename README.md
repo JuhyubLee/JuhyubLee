@@ -1,3 +1,5 @@
+Hi, I'm **Scallos**, an AI developer.
+
 ## Apps
 
 <table>
