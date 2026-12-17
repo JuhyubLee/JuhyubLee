@@ -6,21 +6,21 @@ Hi, I'm **Scallos**, an AI developer.
   <tr>
     <td align="center" valign="top">
       <a href="https://apps.apple.com/kr/app/id6834828359"><img src="assets/kkosunnae.png" width="88" alt="꼬순내잡화점 icon"></a><br>
-      <b>꼬순내잡화점</b><br>
+      <b>꼬순내잡화점 · Kkosunnae</b><br>
       <sub>A cozy game about running<br>a little snack bar with animal friends</sub><br>
       <sub><code>JavaScript</code>&nbsp;<code>Capacitor</code></sub><br>
       <a href="https://apps.apple.com/kr/app/id6834828359">App Store</a> · <a href="https://github.com/JuhyubLee/schnauzer-cafe">Code</a>
     </td>
     <td align="center" valign="top">
       <a href="https://apps.apple.com/kr/app/id6764276354"><img src="assets/couple-diary.png" width="88" alt="우리의 기록 icon"></a><br>
-      <b>우리의 기록</b><br>
+      <b>우리의 기록 · Our Records</b><br>
       <sub>A shared diary for couples:<br>days, photos and places, together</sub><br>
       <sub><code>Flutter</code>&nbsp;<code>Supabase</code></sub><br>
       <a href="https://apps.apple.com/kr/app/id6764276354">App Store</a>
     </td>
     <td align="center" valign="top">
       <a href="https://apps.apple.com/kr/app/id6783301488"><img src="assets/magamham.png" width="88" alt="마감함 icon"></a><br>
-      <b>마감함</b><br>
+      <b>마감함 · Deadline Box</b><br>
       <sub>Never miss a coupon or event deadline;<br>add one straight from a screenshot</sub><br>
       <sub><code>SwiftUI</code>&nbsp;<code>Vision</code></sub><br>
       <a href="https://apps.apple.com/kr/app/id6783301488">App Store</a>
